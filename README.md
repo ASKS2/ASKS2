@@ -90,14 +90,14 @@ These cards update automatically, so stars and descriptions always stay current.
 </div>
 
 ### 📦 Project Overview
+
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| 📊 [**StockSense**](https://github.com/ASKS2/StockSense) | A modular Inventory Management System that digitizes stock operations and replaces manual registers and scattered spreadsheets | **JavaScript** <br/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> |
-| 🌱 [**EcoPulse Enterprise**](https://github.com/ASKS2/EcoPulse_Enterprise) | Enterprise-style web project built with a sustainability theme | **HTML** <br/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> |
-| 🧮 [**DSA-IN-PYTHON**](https://github.com/ASKS2/DSA-IN-PYTHON) | Data structures and algorithms practice in Python | **Python** <br/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> |
-| 📝 [**Java-script-**](https://github.com/ASKS2/Java-script-) | Programs and notes from my JavaScript learning journey | **JavaScript** <br/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> |
-| 🗂️ [**Projects**](https://github.com/ASKS2/Projects) | A collection of Python projects | **Python** <br/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> |
-
+| 📊 [**StockSense**](https://github.com/ASKS2/StockSense) | A modular Inventory Management System that digitizes stock operations and replaces manual registers and scattered spreadsheets | **JavaScript** |
+| 🌱 [**EcoPulse Enterprise**](https://github.com/ASKS2/EcoPulse_Enterprise) | Enterprise-style web project built with a sustainability theme | **HTML** |
+| 🧮 [**DSA-IN-PYTHON**](https://github.com/ASKS2/DSA-IN-PYTHON) | Data structures and algorithms practice in Python | **Python** |
+| 📝 [**Java-script-**](https://github.com/ASKS2/Java-script-) | Programs and notes from my JavaScript learning journey | **JavaScript** |
+| 🗂️ [**Projects**](https://github.com/ASKS2/Projects) | A collection of Python projects | **Python** |
 ## 📈 Live GitHub Tracking
 
 <div align="center">
@@ -117,15 +117,6 @@ These cards update automatically, so stars and descriptions always stay current.
 
 > 💡 **Note:** these widgets are served by free community services. If one ever shows an error, it is usually a temporary rate limit and it recovers on its own.
 
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-<img width="98%" src="https://github-profile-trophy.vercel.app/?username=ASKS2&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="GitHub trophies" />
-
-</div>
 
 ---
 
