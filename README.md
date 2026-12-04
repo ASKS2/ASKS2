@@ -1,8 +1,4 @@
-<!-- ═══════════════════════════════════════════════════════════════
-     Profile README for ASKS2 (Ashish Kumar Sharma)
-     Setup: create a PUBLIC repo named exactly "ASKS2" and put this
-     file at its root as README.md. It then appears on your profile.
-     ═══════════════════════════════════════════════════════════════ -->
+
 
 <div align="center">
 
@@ -44,8 +40,8 @@
  ┌──────────────────────────┐
  │  name   : Ashish Sharma  │
  │  github : ASKS2          │
- │  focus  : Python · JS    │
- │  status : Learning 🚀    │
+ │  focus  : Python · C++   │
+ │  status : Learning 🚀   │
  └──────────────────────────┘
 ```
 
@@ -94,16 +90,13 @@ These cards update automatically, so stars and descriptions always stay current.
 </div>
 
 ### 📦 Project Overview
-
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| 📊 [**StockSense**](https://github.com/ASKS2/StockSense) | A modular Inventory Management System that digitizes stock operations and replaces manual registers and scattered spreadsheets | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square) |
-| 🌱 [**EcoPulse Enterprise**](https://github.com/ASKS2/EcoPulse_Enterprise) | Enterprise-style web project built with a sustainability theme | ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white&style=flat-square) |
-| 🧮 [**DSA-IN-PYTHON**](https://github.com/ASKS2/DSA-IN-PYTHON) | Data structures and algorithms practice in Python | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
-| 📝 [**Java-script-**](https://github.com/ASKS2/Java-script-) | Programs and notes from my JavaScript learning journey | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square) |
-| 🗂️ [**Projects**](https://github.com/ASKS2/Projects) | A collection of Python projects | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
-
----
+| 📊 [**StockSense**](https://github.com/ASKS2/StockSense) | A modular Inventory Management System that digitizes stock operations and replaces manual registers and scattered spreadsheets | **JavaScript** <br/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> |
+| 🌱 [**EcoPulse Enterprise**](https://github.com/ASKS2/EcoPulse_Enterprise) | Enterprise-style web project built with a sustainability theme | **HTML** <br/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> |
+| 🧮 [**DSA-IN-PYTHON**](https://github.com/ASKS2/DSA-IN-PYTHON) | Data structures and algorithms practice in Python | **Python** <br/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> |
+| 📝 [**Java-script-**](https://github.com/ASKS2/Java-script-) | Programs and notes from my JavaScript learning journey | **JavaScript** <br/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> |
+| 🗂️ [**Projects**](https://github.com/ASKS2/Projects) | A collection of Python projects | **Python** <br/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> |
 
 ## 📈 Live GitHub Tracking
 
@@ -156,7 +149,7 @@ These cards update automatically, so stars and descriptions always stay current.
 
 - 🔭 Building and improving **StockSense**
 - 🌱 Practising problems daily in **DSA-IN-PYTHON**
-- 📖 Deepening my **JavaScript** fundamentals
+- 📖 Deepening my **C++** fundamentals
 - 🎯 Goal: grow from learner to extraordinary engineer
 
 ---
