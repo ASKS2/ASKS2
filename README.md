@@ -1,11 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0ea5e9,50:6366f1,100:a855f7&text=Ashish%20Kumar%20Sharma&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Trying%20to%20be%20extraordinary%2C%20one%20commit%20at%20a%20time&descSize=18&descAlignY=58&animation=fadeIn" alt="Ashish Kumar Sharma banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0ea5e9,50:6366f1,100:a855f7&text=Ashish%20Kumar%20Sharma&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Building%20projects%2C%20solving%20problems%2C%20learning%20every%20day&descSize=18&descAlignY=58&animation=fadeIn" alt="Ashish Kumar Sharma banner" />
 
 <a href="https://github.com/ASKS2">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Ashish+%F0%9F%91%8B;I+build+things+with+Python+%26+JavaScript;I+practice+DSA+and+ship+real+projects;Always+learning%2C+always+building" alt="Typing animation" />
 </a>
-
 <br/>
 
 <a href="https://www.linkedin.com/in/ashishkumarsharma-aks"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
