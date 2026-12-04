@@ -125,7 +125,7 @@
 
 <br/><br/>
 
-<i>"Hey, this is Ashish trying to be an extraordinary."</i>
+
 
 <br/>
 
