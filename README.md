@@ -99,7 +99,7 @@
 
 </div>
 
-<sub>Needs the optional workflow at <code>.github/workflows/snake.yml</code> (see the setup notes). Until it runs once, delete this section or the image will look broken.</sub>
+
 
 ---
 
