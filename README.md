@@ -16,17 +16,17 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 <table>
 <tr>
 <td width="60%" valign="top">
 
-- 🎯 **Focus:** Building practical software, from inventory systems to sustainability dashboards
-- 🧠 **Sharpening:** Data Structures & Algorithms in Python
-- 🌐 **Exploring:** JavaScript and front-end web development
-- 📚 **Habit:** I document my learning journey in public through code and notes
-- 🤝 **Open to:** Collaboration, internships and learning opportunities
+-  **Focus:** Building practical software, from inventory systems to sustainability dashboards
+-  **Sharpening:** Data Structures & Algorithms in Python
+-  **Exploring:** JavaScript and front-end web development
+-  **Habit:** I document my learning journey in public through code and notes
+-  **Open to:** Collaboration, internships and learning opportunities
 
 </td>
 <td width="40%" valign="top" align="center">
@@ -36,7 +36,7 @@
  │  name   : Ashish Sharma  │
  │  github : ASKS2          │
  │  focus  : Python · C++   │
- │  status : Learning 🚀   │
+ │  status : Learning       │
  └──────────────────────────┘
 ```
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -62,21 +62,21 @@
 
 ---
 
-## 🚀 Featured Projects (live from GitHub)
+##  Featured Projects (live from GitHub)
 
-These cards update automatically, so stars and descriptions always stay current.
 
-### 📦 Project Overview
+
+### Project Overview
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| 📊 [**StockSense**](https://github.com/ASKS2/StockSense) | A modular Inventory Management System that digitizes stock operations and replaces manual registers and scattered spreadsheets | **JavaScript** |
-| 🌱 [**EcoPulse Enterprise**](https://github.com/ASKS2/EcoPulse_Enterprise) | Enterprise-style web project built with a sustainability theme | **HTML** |
-| 🧮 [**DSA-IN-PYTHON**](https://github.com/ASKS2/DSA-IN-PYTHON) | Data structures and algorithms practice in Python | **Python** |
-| 📝 [**Java-script-**](https://github.com/ASKS2/Java-script-) | Programs and notes from my JavaScript learning journey | **JavaScript** |
-| 🗂️ [**Projects**](https://github.com/ASKS2/Projects) | A collection of Python projects | **Python** |
+|  [**StockSense**](https://github.com/ASKS2/StockSense) | A modular Inventory Management System that digitizes stock operations and replaces manual registers and scattered spreadsheets | **JavaScript** |
+|  [**EcoPulse Enterprise**](https://github.com/ASKS2/EcoPulse_Enterprise) | Enterprise-style web project built with a sustainability theme | **HTML** |
+|  [**DSA-IN-PYTHON**](https://github.com/ASKS2/DSA-IN-PYTHON) | Data structures and algorithms practice in Python | **Python** |
+|  [**Java-script-**](https://github.com/ASKS2/Java-script-) | Programs and notes from my JavaScript learning journey | **JavaScript** |
+|  [**Projects**](https://github.com/ASKS2/Projects) | A collection of Python projects | **Python** |
 
-## 📈 Live GitHub Tracking
+##  Live GitHub Tracking
 
 <div align="center">
 
@@ -84,11 +84,10 @@ These cards update automatically, so stars and descriptions always stay current.
 
 </div>
 
-> 💡 **Note:** these widgets are served by free community services. If one ever shows an error, it is usually a temporary rate limit and it recovers on its own.
 
 ---
 
-## 🐍 Contribution Snake
+##  Contribution Snake
 
 <div align="center">
 
@@ -104,16 +103,16 @@ These cards update automatically, so stars and descriptions always stay current.
 
 ---
 
-## 🗺️ Currently
+##  Currently
 
-- 🔭 Building and improving **StockSense**
-- 🌱 Practising problems daily in **DSA-IN-PYTHON**
-- 📖 Deepening my **C++** fundamentals
-- 🎯 Goal: grow from learner to extraordinary engineer
+-  Building and improving **StockSense**
+-  Practising problems daily in **DSA-IN-PYTHON**
+-  Deepening my **C++** fundamentals
+-  Goal: grow from learner to extraordinary engineer
 
 ---
 
-## 📫 Let's Connect
+##  Let's Connect
 
 <div align="center">
 
