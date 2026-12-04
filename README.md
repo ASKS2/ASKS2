@@ -1,5 +1,3 @@
-
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0ea5e9,50:6366f1,100:a855f7&text=Ashish%20Kumar%20Sharma&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Trying%20to%20be%20extraordinary%2C%20one%20commit%20at%20a%20time&descSize=18&descAlignY=58&animation=fadeIn" alt="Ashish Kumar Sharma banner" />
@@ -13,9 +11,6 @@
 <a href="https://www.linkedin.com/in/ashishkumarsharma-aks"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/ASKS2"><img src="https://img.shields.io/badge/GitHub-ASKS2-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://github.com/ASKS2?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-6366f1?style=for-the-badge&logo=gitbook&logoColor=white" alt="Repositories" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=ASKS2&label=Profile%20views&color=6366f1&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/ASKS2?label=Followers&style=flat-square&color=0ea5e9&logo=github" alt="Followers" />
 
 </div>
 
@@ -71,24 +66,6 @@
 
 These cards update automatically, so stars and descriptions always stay current.
 
-<div align="center">
-
-<a href="https://github.com/ASKS2/StockSense">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ASKS2&repo=StockSense&theme=tokyonight&hide_border=true" alt="StockSense" />
-</a>
-<a href="https://github.com/ASKS2/EcoPulse_Enterprise">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ASKS2&repo=EcoPulse_Enterprise&theme=tokyonight&hide_border=true" alt="EcoPulse Enterprise" />
-</a>
-
-<a href="https://github.com/ASKS2/DSA-IN-PYTHON">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ASKS2&repo=DSA-IN-PYTHON&theme=tokyonight&hide_border=true" alt="DSA in Python" />
-</a>
-<a href="https://github.com/ASKS2/Java-script-">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ASKS2&repo=Java-script-&theme=tokyonight&hide_border=true" alt="JavaScript notes" />
-</a>
-
-</div>
-
 ### 📦 Project Overview
 
 | Project | What it is | Stack |
@@ -98,25 +75,16 @@ These cards update automatically, so stars and descriptions always stay current.
 | 🧮 [**DSA-IN-PYTHON**](https://github.com/ASKS2/DSA-IN-PYTHON) | Data structures and algorithms practice in Python | **Python** |
 | 📝 [**Java-script-**](https://github.com/ASKS2/Java-script-) | Programs and notes from my JavaScript learning journey | **JavaScript** |
 | 🗂️ [**Projects**](https://github.com/ASKS2/Projects) | A collection of Python projects | **Python** |
+
 ## 📈 Live GitHub Tracking
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ASKS2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASKS2&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-
-<br/>
-
 <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=ASKS2&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ASKS2&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
 
 </div>
 
 > 💡 **Note:** these widgets are served by free community services. If one ever shows an error, it is usually a temporary rate limit and it recovers on its own.
-
 
 ---
 
@@ -150,8 +118,12 @@ These cards update automatically, so stars and descriptions always stay current.
 <div align="center">
 
 <a href="https://www.linkedin.com/in/ashishkumarsharma-aks">
-  <img src="https://img.shields.io/badge/Message%20me%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/Message%20me%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message me on LinkedIn" />
 </a>
+
+<br/>
+
+🔗 <a href="https://www.linkedin.com/in/ashishkumarsharma-aks">linkedin.com/in/ashishkumarsharma-aks</a>
 
 <br/><br/>
 
